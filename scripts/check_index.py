@@ -164,6 +164,16 @@ def download(url: str) -> bytes:
     try:
         with urllib.request.urlopen(request, timeout=60) as response:
             body: bytes = response.read(MAX_ARCHIVE + 1)
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            raise Problem(
+                f"could not download {url}: GitHub has no such commit in a public "
+                "repository. Check that the repository is public (store plugins "
+                "are downloaded without signing in), that its name is right, and "
+                "that the commit is pushed (git branch -r --contains <commit>) and "
+                "belongs to the plugin's repository, not the store's."
+            ) from error
+        raise Problem(f"could not download {url}: {error}") from error
     except urllib.error.URLError as error:
         raise Problem(f"could not download {url}: {error}") from error
     if len(body) > MAX_ARCHIVE:

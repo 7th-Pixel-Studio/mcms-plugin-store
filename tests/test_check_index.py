@@ -102,5 +102,19 @@ class FolderTests(unittest.TestCase):
         check_index.check_folder(self.folder)
 
 
+class DownloadTests(unittest.TestCase):
+    def test_a_missing_commit_is_explained(self) -> None:
+        import io
+        import urllib.error
+        from unittest import mock
+
+        missing = urllib.error.HTTPError(
+            "https://codeload.github.com/x/y/zip/0", 404, "Not Found", {}, io.BytesIO()
+        )
+        with mock.patch.object(check_index.urllib.request, "urlopen", side_effect=missing):
+            with self.assertRaisesRegex(check_index.Problem, "public"):
+                check_index.download("https://codeload.github.com/x/y/zip/0")
+
+
 if __name__ == "__main__":
     unittest.main()
