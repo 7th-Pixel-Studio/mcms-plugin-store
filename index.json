@@ -18,9 +18,9 @@
         {
           "version": "1.1.0",
           "repository": "7th-Pixel-Studio/mcms-plugin-back-to-top",
-          "commit": "44113fb9cd7a2dfe12a5e7ee7a54ba26b0c5d8bb",
+          "commit": "dfbcfed92f9bdd9ed68a12a6544bd017d1e37e41",
           "path": "plugin",
-          "sha256": "8b8f14660e733abd6a44fe6e2ab967447a735b9686234f705e54a0a170bdfb5e"
+          "sha256": "dbe9facf736068b005cd1d10d19a9123bd0f89cf1ec8bf62c34325c3ea1cfb99"
         }
       ]
     }
