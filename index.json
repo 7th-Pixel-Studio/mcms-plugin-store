@@ -21,6 +21,54 @@
           "commit": "dfbcfed92f9bdd9ed68a12a6544bd017d1e37e41",
           "path": "plugin",
           "sha256": "dbe9facf736068b005cd1d10d19a9123bd0f89cf1ec8bf62c34325c3ea1cfb99"
+        },
+        {
+          "identifier": "analytics",
+          "name": "Analytics",
+          "description": "Adds Plausible, Fathom, Matomo or Google Analytics 4 to every page. With the cookie_consent plugin on, Matomo and Google Analytics wait for the visitor to accept.",
+          "author": "7th Pixel Studio",
+          "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-analytics",
+          "releases": [
+            {
+              "version": "1.0.0",
+              "repository": "7th-Pixel-Studio/mcms-plugin-analytics",
+              "commit": "8ded337654608c2ee565a8eb05e7d45b07638db6",
+              "sha256": "ec8ff997b67de04f969de34954ebb7ae515f4a0c7083e3c001bb7912345147b9",
+              "path": ""
+            }
+          ]
+        },
+        {
+          "identifier": "cookie_consent",
+          "name": "Cookie consent",
+          "description": "A cookie banner with equal Accept and Reject buttons, a Cookie settings link to change the choice, and window.MCMS.consent for other plugins.",
+          "author": "7th Pixel Studio",
+          "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-cookie-consent",
+          "releases": [
+            {
+              "version": "1.0.0",
+              "repository": "7th-Pixel-Studio/mcms-plugin-cookie-consent",
+              "commit": "ea5076df479b4d427071d4ea69f7888706448b8b",
+              "sha256": "0b363f717d28f1b1deed90bc7350388e3ce5e5cc7f6ee7f2e7279bf38db1ec83",
+              "path": ""
+            }
+          ]
+        },
+        {
+          "identifier": "countdown",
+          "name": "Countdown",
+          "description": "A live countdown to a date and time, in days, hours, minutes and seconds, with a message when it ends.",
+          "author": "7th Pixel Studio",
+          "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-countdown",
+          "releases": [
+            {
+              "version": "1.0.0",
+              "repository": "7th-Pixel-Studio/mcms-plugin-countdown",
+              "commit": "9ccda84262b5e69c5448ef60a0a96802738627ec",
+              "sha256": "6537d600b999901953919eb7621cf699aa0e2167d5b760c6459dcf59ad6dd513",
+              "path": ""
+            }
+          ]
         }
       ]
     }
