@@ -21,6 +21,77 @@
           "commit": "dfbcfed92f9bdd9ed68a12a6544bd017d1e37e41",
           "path": "plugin",
           "sha256": "dbe9facf736068b005cd1d10d19a9123bd0f89cf1ec8bf62c34325c3ea1cfb99"
+        },
+        {
+          "version": "1.2.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-back-to-top",
+          "commit": "8f39400303064cffe094e59b2f40e338da6caaf1",
+          "path": "plugin",
+          "sha256": "c085a89b23fffb07d95caa6553052217dbee20c26e9304307953ce2a3b3cd3ed"
+        }
+      ]
+    },
+    {
+      "identifier": "analytics",
+      "name": "Analytics",
+      "description": "Adds Plausible, Fathom, Matomo or Google Analytics 4 to every page. With the cookie_consent plugin on, Matomo and Google Analytics wait for the visitor to accept.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-analytics",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-analytics",
+          "commit": "3e29cc7b36faad36d9bddda5ed90fa62e2115403",
+          "sha256": "642c2af6369f5cc813d5a6366ca8e17d829b29252f398de0bb8fc01355bd86ff",
+          "path": ""
+        }
+      ]
+    },
+    {
+      "identifier": "cookie_consent",
+      "name": "Cookie consent",
+      "description": "A cookie banner with equal Accept and Reject buttons, a Cookie settings link to change the choice, and window.MCMS.consent for other plugins.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-cookie-consent",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-cookie-consent",
+          "commit": "abf9ad096bac6f79e8ce8448152c8ae07c663a00",
+          "sha256": "4611f7e42c58880fdd9fb52e8a84fd682cb4d7046587e980d7dcc7022f1ced26",
+          "path": ""
+        }
+      ]
+    },
+    {
+      "identifier": "countdown",
+      "name": "Countdown",
+      "description": "A live countdown to a date and time, in days, hours, minutes and seconds, with a message when it ends.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-countdown",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-countdown",
+          "commit": "10de83c3bdc4afa958c6b5df1a02440224f79d31",
+          "sha256": "a2a426fa5046162250e2bb99e9b2dd5d79b4923e0d5354e8ab0717c6441891cc",
+          "path": ""
+        }
+      ]
+    },
+    {
+      "identifier": "charts",
+      "name": "Charts",
+      "description": "Bar, line, pie and donut charts drawn from data in the page (or a data context), with values on hover, filtering on click and links. No outside library.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-charts",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-charts",
+          "commit": "b8924c69ce57c79b785f0b9199c70f6f33cc4e57",
+          "sha256": "279be07744ddbb1065891aedc85719949d2bc260083d1feec883aa41002c845d",
+          "path": ""
         }
       ]
     }
