@@ -27,7 +27,8 @@
           "repository": "7th-Pixel-Studio/mcms-plugin-back-to-top",
           "commit": "8f39400303064cffe094e59b2f40e338da6caaf1",
           "path": "plugin",
-          "sha256": "c085a89b23fffb07d95caa6553052217dbee20c26e9304307953ce2a3b3cd3ed"
+          "sha256": "c085a89b23fffb07d95caa6553052217dbee20c26e9304307953ce2a3b3cd3ed",
+          "requires_mcms": ">=0.3.0"
         }
       ]
     },
@@ -43,7 +44,8 @@
           "repository": "7th-Pixel-Studio/mcms-plugin-analytics",
           "commit": "3e29cc7b36faad36d9bddda5ed90fa62e2115403",
           "sha256": "642c2af6369f5cc813d5a6366ca8e17d829b29252f398de0bb8fc01355bd86ff",
-          "path": ""
+          "path": "",
+          "requires_mcms": ">=0.3.0"
         }
       ]
     },
@@ -59,7 +61,8 @@
           "repository": "7th-Pixel-Studio/mcms-plugin-cookie-consent",
           "commit": "abf9ad096bac6f79e8ce8448152c8ae07c663a00",
           "sha256": "4611f7e42c58880fdd9fb52e8a84fd682cb4d7046587e980d7dcc7022f1ced26",
-          "path": ""
+          "path": "",
+          "requires_mcms": ">=0.3.0"
         }
       ]
     },
@@ -75,7 +78,8 @@
           "repository": "7th-Pixel-Studio/mcms-plugin-countdown",
           "commit": "10de83c3bdc4afa958c6b5df1a02440224f79d31",
           "sha256": "a2a426fa5046162250e2bb99e9b2dd5d79b4923e0d5354e8ab0717c6441891cc",
-          "path": ""
+          "path": "",
+          "requires_mcms": ">=0.3.0"
         }
       ]
     },
@@ -92,6 +96,133 @@
           "commit": "b8924c69ce57c79b785f0b9199c70f6f33cc4e57",
           "sha256": "279be07744ddbb1065891aedc85719949d2bc260083d1feec883aa41002c845d",
           "path": ""
+        },
+        {
+          "version": "1.0.1",
+          "repository": "7th-Pixel-Studio/mcms-plugin-charts",
+          "commit": "5669eb49ec949bd851eb19487a38408646f8858b",
+          "sha256": "2aa11804c49949ba748c6fa94104f988ff4080080ac62687564b3ba1757ac12a",
+          "path": "",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "gallery",
+      "name": "Gallery and lightbox",
+      "description": "Image galleries in grid, masonry or justified rows, opening in a lightbox with captions, next and previous. Any single image can open in the lightbox too.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-gallery",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-gallery",
+          "commit": "8ac7c0a155f063215b3b3b477b0eacc7414d927d",
+          "path": "",
+          "sha256": "e63dea42d66a06519f313fd17b938e3d848ce4d34a3a020310dfd43d3fba7121",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "slider",
+      "name": "Slider",
+      "description": "Slides of any content (images, cards, quotes) with swipe, arrows and dots. Autoplay only when a slider asks for it, with a pause button.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-slider",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-slider",
+          "commit": "a9d7e5a7bb0dea6c346407f9efde063d89a9bb0c",
+          "path": "",
+          "sha256": "dd49489aab56bc18cf218c68f6524bf6ee0fd1c4d10932d0532457e7ce2543c0",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "tabs",
+      "name": "Tabs and accordion",
+      "description": "Panels shown as tabs or as an accordion. Tabs turn into an accordion on narrow screens; without JavaScript every panel shows under its heading.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-tabs",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-tabs",
+          "commit": "4967b83b8395894a3ee5f333f086306aca9cad3f",
+          "path": "",
+          "sha256": "17cd39da2fa61fc656c63937b2224a63f6b9a5830847f8970c4ef15db17e90bd",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "map",
+      "name": "Map embed",
+      "description": "A map of a place from OpenStreetMap or Google Maps, loaded only when the visitor asks for it (or at once after cookie consent, if the site chooses).",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-map",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-map",
+          "commit": "c4f290531491796d91e24872480c15b486eaf9d2",
+          "path": "",
+          "sha256": "964a46b63ad049b74439005e7aded7cabaa298d321a4f4dc598ac95524bfdea5",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "pricing",
+      "name": "Pricing table",
+      "description": "Plan cards with a featured plan, a badge, feature lists with ticks, and a switch between billing periods (monthly and yearly prices).",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-pricing",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-pricing",
+          "commit": "e8b0851e25b452576d8ef4962e5d413969526da0",
+          "path": "",
+          "sha256": "68d92e2de0e09770bdeda3d9f56fb7cbc67c2d616ca2f6ba940f74c4f263d7ed",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "share",
+      "name": "Social sharing",
+      "description": "Share buttons for WhatsApp, X, Facebook, LinkedIn, Telegram, Reddit, Bluesky and email, a Copy link button and the phone's share sheet. Plain links: no outside scripts or trackers.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-share",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-share",
+          "commit": "75673304cba4f2233e6c853316bb156011b2d0fc",
+          "path": "",
+          "sha256": "e73983be9e2a497fb1231355cdca8c4678ba19b4dfaa96afe20baffff72161a5",
+          "requires_mcms": ">=0.3.0"
+        }
+      ]
+    },
+    {
+      "identifier": "testimonials",
+      "name": "Testimonials",
+      "description": "Quotes from clients as cards in a grid or masonry columns, or one large quote, with optional star ratings and photos. Works inside the slider plugin too.",
+      "author": "7th Pixel Studio",
+      "homepage": "https://github.com/7th-Pixel-Studio/mcms-plugin-testimonials",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "repository": "7th-Pixel-Studio/mcms-plugin-testimonials",
+          "commit": "9279f90f31f66d837173be99596b2ca8cd0fb545",
+          "path": "",
+          "sha256": "0f5749fbdc67d10fee3a75c809ae0efcf7301b0829256f5f920a3c3613e2394d",
+          "requires_mcms": ">=0.3.0"
         }
       ]
     }
